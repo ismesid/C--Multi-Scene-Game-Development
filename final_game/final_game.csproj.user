@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Game1PlayScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Game1Scene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Game2PlayScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Game2Scene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Game3PlayScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Game3Scene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="IntroductionScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoseScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StartScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WinScene.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
